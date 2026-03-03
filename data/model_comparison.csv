@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE (%)
+Naive Baseline,15.18,19.82,7.17
+SARIMA,9.39,11.98,4.35
+Random Forest,15.85,18.71,6.98
+XGBoost,16.82,19.84,7.39
